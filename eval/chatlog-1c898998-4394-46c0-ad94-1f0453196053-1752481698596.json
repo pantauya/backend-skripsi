@@ -1,0 +1,12 @@
+{
+  "threadId" : "1c898998-4394-46c0-ad94-1f0453196053",
+  "timestamp" : "2025-07-14T15:28:18.595658900",
+  "userQuery" : "adakah dokumen di dalam database?",
+  "expandedQueries" : [ "adakah dokumen di dalam database?", "how to check for documents in a database", "database empty document check" ],
+  "retrievedDocuments" : [ ],
+  "rankedDocuments" : [ ],
+  "compressedDocuments" : [ ],
+  "augmentedQuery" : "Query[text=Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda.]",
+  "thought" : "",
+  "content" : "This response indicates that the system was unable to understand or find an answer to your previous query.  To help me provide a better response, please provide the original query you asked.  I need to know what you were asking about in order to give you a helpful answer.\n"
+}

@@ -1,0 +1,12 @@
+{
+  "threadId" : "7131c941-194b-490b-bbee-06efde140f63",
+  "timestamp" : "2025-07-14T15:23:12.246730800",
+  "userQuery" : "apakah kamu bisa membantu aku?",
+  "expandedQueries" : [ "apakah kamu bisa membantu aku?", "bagaimana cara saya mendapatkan bantuan?", "apa saja layanan bantuan yang tersedia?" ],
+  "retrievedDocuments" : [ ],
+  "rankedDocuments" : [ ],
+  "compressedDocuments" : [ ],
+  "augmentedQuery" : "Query[text=Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda.]",
+  "thought" : "",
+  "content" : "This response indicates that the system was unable to understand or find information relevant to your previous query. To help me provide a better response, please provide me with the question you asked. I need to know what you were asking about to be able to assist you.\n"
+}

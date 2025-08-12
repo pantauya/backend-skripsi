@@ -1,0 +1,12 @@
+{
+  "threadId" : "7131c941-194b-490b-bbee-06efde140f63",
+  "timestamp" : "2025-07-14T13:35:48.243106100",
+  "userQuery" : "siapa yang melakukan pengawasan fungsional?",
+  "expandedQueries" : [ "siapa yang melakukan pengawasan fungsional?", "siapa penanggung jawab pengawasan fungsional?", "apa saja contoh pelaksanaan pengawasan fungsional?" ],
+  "retrievedDocuments" : [ ],
+  "rankedDocuments" : [ ],
+  "compressedDocuments" : [ ],
+  "augmentedQuery" : "Query[text=Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda.]",
+  "thought" : "",
+  "content" : "This response indicates that the system was unable to understand or find information relevant to your original query. To help me provide a better response, please tell me:\n\n*   **What was your original question?** The more detail you provide, the better I can understand what you're looking for.\n*   **What were you trying to achieve?** Knowing your goal can help me suggest alternative approaches or information sources.\n\nFor example, instead of just saying \"Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda,\" I could say:\n\n*   \"I'm sorry, I couldn't find information about [your original question]. Could you please provide more details?\"\n*   \"I couldn't find information directly related to [your original question], but perhaps I can help you with [related topic]. Would you be interested in that?\"\n\nLooking forward to helping you!\n"
+}

@@ -1,0 +1,12 @@
+{
+  "threadId" : "7131c941-194b-490b-bbee-06efde140f63",
+  "timestamp" : "2025-07-14T15:50:37.814374500",
+  "userQuery" : "apakah kamu bisa menjelaskan tentang planet?",
+  "expandedQueries" : [ "apakah kamu bisa menjelaskan tentang planet?", "Apa saja klasifikasi planet dan contohnya?", "Bagaimana planet terbentuk dan berevolusi?" ],
+  "retrievedDocuments" : [ ],
+  "rankedDocuments" : [ ],
+  "compressedDocuments" : [ ],
+  "augmentedQuery" : "Query[text=Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda.]",
+  "thought" : "",
+  "content" : "This response indicates that the system was unable to understand or find information relevant to your previous query. To help me provide a better response, please provide the original question or a more specific request. I need to know what you were asking about to give you a helpful answer.\n"
+}

@@ -42,6 +42,7 @@ public class Message {
     @JoinColumn(name = "thread_id")
     @JsonBackReference
     private Thread thread;
+
 }
 
 

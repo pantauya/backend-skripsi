@@ -1,0 +1,12 @@
+{
+  "threadId" : "7131c941-194b-490b-bbee-06efde140f63",
+  "timestamp" : "2025-07-14T15:36:21.617779500",
+  "userQuery" : "jelaskan tentang tata kelola badan pusat statistik?",
+  "expandedQueries" : [ "jelaskan tentang tata kelola badan pusat statistik?", "bagaimana BPS diatur dan dikelola?", "apa saja prinsip tata kelola yang diterapkan di Badan Pusat Statistik?" ],
+  "retrievedDocuments" : [ ],
+  "rankedDocuments" : [ ],
+  "compressedDocuments" : [ ],
+  "augmentedQuery" : "Query[text=Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda.]",
+  "thought" : "",
+  "content" : "Ini adalah respons standar yang menunjukkan bahwa sistem tidak memiliki informasi yang cukup untuk menjawab pertanyaan Anda.  Untuk mendapatkan jawaban yang lebih baik, coba:\n\n*   **Menyatakan pertanyaan Anda dengan lebih jelas dan spesifik.** Semakin jelas pertanyaan Anda, semakin mudah bagi sistem untuk memahami apa yang Anda cari.\n*   **Memberikan lebih banyak konteks.** Jika pertanyaan Anda bergantung pada informasi sebelumnya, pastikan untuk menyertakan informasi tersebut.\n*   **Menggunakan kata kunci yang berbeda.** Mungkin ada cara lain untuk menanyakan pertanyaan yang sama menggunakan kata-kata yang lebih mudah dipahami oleh sistem.\n*   **Memecah pertanyaan menjadi pertanyaan yang lebih kecil.** Jika pertanyaan Anda kompleks, coba pecah menjadi beberapa pertanyaan yang lebih sederhana.\n*   **Memastikan pertanyaan Anda berada dalam domain pengetahuan sistem.** Sistem mungkin tidak memiliki informasi tentang semua topik.\n\nJika Anda dapat memberikan pertanyaan Anda, saya akan mencoba yang terbaik untuk menjawabnya.\n"
+}

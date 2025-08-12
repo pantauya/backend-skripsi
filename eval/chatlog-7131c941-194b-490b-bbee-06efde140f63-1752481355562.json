@@ -1,0 +1,12 @@
+{
+  "threadId" : "7131c941-194b-490b-bbee-06efde140f63",
+  "timestamp" : "2025-07-14T15:22:35.560709600",
+  "userQuery" : "Siapa yang melakukan pengawasan fungsional?",
+  "expandedQueries" : [ "Siapa yang melakukan pengawasan fungsional?", "Apa saja lembaga yang melakukan pengawasan fungsional?", "Bagaimana mekanisme pengawasan fungsional dilaksanakan?" ],
+  "retrievedDocuments" : [ ],
+  "rankedDocuments" : [ ],
+  "compressedDocuments" : [ ],
+  "augmentedQuery" : "Query[text=Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda.]",
+  "thought" : "",
+  "content" : "This response indicates that the system was unable to understand or find information relevant to your previous query. To help me provide a better answer, please provide the question you were trying to ask.\n\nFor example, you could say:\n\n* \"I asked about the capital of France.\"\n* \"I was trying to find information on the best pizza places in New York City.\"\n* \"My question was about the history of the Roman Empire.\"\n\nOnce you provide the original question, I will do my best to answer it.\n"
+}

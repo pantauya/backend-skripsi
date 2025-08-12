@@ -1,0 +1,12 @@
+{
+  "threadId" : "7131c941-194b-490b-bbee-06efde140f63",
+  "timestamp" : "2025-07-14T13:35:21.926446700",
+  "userQuery" : "siapa yang melakukan pengawasan fungsional?",
+  "expandedQueries" : [ "siapa yang melakukan pengawasan fungsional?", "Siapa yang bertanggung jawab atas pengawasan fungsional?", "Apa saja lembaga yang melaksanakan pengawasan fungsional?" ],
+  "retrievedDocuments" : [ ],
+  "rankedDocuments" : [ ],
+  "compressedDocuments" : [ ],
+  "augmentedQuery" : "Query[text=Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda.]",
+  "thought" : "",
+  "content" : "This response indicates that the system was unable to understand or find information relevant to your previous query. To help me provide a better answer, please try:\n\n*   **Rephrasing your question:** Use different keywords or a simpler sentence structure.\n*   **Providing more context:** Give me more background information about what you're looking for.\n*   **Being more specific:** Narrow down your question to a particular topic or area.\n\nFor example, instead of a vague question like \"Tell me about something interesting,\" try something like \"Tell me about the history of the Eiffel Tower\" or \"What are some interesting facts about black holes?\"\n\nI'm here to help, so please provide me with a clearer question!\n"
+}

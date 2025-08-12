@@ -24,7 +24,7 @@ public class SimpleDocumentRanker implements DocumentRanker {
     "Baru", 1,
     "Berlaku", 2,
     "Mengubah", 3,
-    "diubah", 4,
+    "Diubah", 4,
     "Mencabut", 5,
     "Dicabut", 6
 );
@@ -79,13 +79,14 @@ public class SimpleDocumentRanker implements DocumentRanker {
 
                 // Ambil status dan konversi ke prioritas
                 String status = ((String) doc.getMetadata().getOrDefault("status_peraturan", "Berlaku")).toLowerCase();
-                int statusPriority = STATUS_PRIORITY.getOrDefault(status, 0); // makin tinggi makin tidak diprioritaskan
+                int statusPriority = STATUS_PRIORITY.getOrDefault(status, Integer.MAX_VALUE); // makin tinggi makin tidak diprioritaskan
+
 
                 return new ScoredDocument(doc, maxSimilarity, statusPriority);
             })
             .sorted(Comparator
-                .comparingInt(ScoredDocument::statusPriority)
-                .thenComparingDouble(ScoredDocument::score).reversed()) // skor tertinggi lebih dulu
+                .comparingDouble(ScoredDocument::score).reversed()
+              .thenComparingInt(ScoredDocument::statusPriority)) 
             .map(ScoredDocument::document)
             .collect(Collectors.toList());
 

@@ -4,6 +4,7 @@ import com.shawa.chatbotrag.entity.Thread;
 import com.shawa.chatbotrag.repository.ThreadRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.http.ResponseEntity;
 
 import java.time.LocalDateTime;
 import java.util.List;
@@ -28,6 +29,16 @@ public class ThreadController {
     public List<Thread> getAllThreads() {
         return threadRepository.findAllByOrderByUpdatedAtDesc(); // ini sudah pasti urut descending
     }
+        @DeleteMapping("/{id}")
+        public ResponseEntity<?> deleteThread(@PathVariable UUID id) {
+            return threadRepository.findById(id)
+                    .map(thread -> {
+                        threadRepository.delete(thread);
+                        return ResponseEntity.noContent().build();
+                    })
+                    .orElse(ResponseEntity.notFound().build());
+        }
+
 }
 
 

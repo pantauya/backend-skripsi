@@ -30,24 +30,18 @@ public List<Document> compress(Query query, List<Document> documents) {
             String summary = summarize(doc.getContent(), query.text()).trim();
 
             if (summary.isEmpty()) {
-                return null; // Skip dokumen yang tidak relevan
+                return null;
             }
 
-            // Ambil metadata
             Map<String, Object> originalMetadata = doc.getMetadata();
             String fileName = originalMetadata.getOrDefault("file_name", "Tidak diketahui").toString();
             String statusPeraturan = originalMetadata.getOrDefault("status_peraturan", "Tidak diketahui").toString();
-
-            // Gabungkan ringkasan + metadata ke dalam content dokumen
             String combinedContent = String.format(
               "Summary:\n%s\nSource: %s\nStatus: %s",
                 summary,
                 fileName,
                 statusPeraturan
             );
-
-
-            // Metadata tetap disalin jika ingin digunakan juga
             Map<String, Object> metadataCopy = new HashMap<>();
             metadataCopy.put("file_name", fileName);
             metadataCopy.put("status_peraturan", statusPeraturan);
@@ -57,8 +51,6 @@ public List<Document> compress(Query query, List<Document> documents) {
         .filter(Objects::nonNull)
         .collect(Collectors.toList());
 }
-
-
     private String summarize(String content, String query) {
     String prompt = String.format(
         "You are a legal assistant that extracts only the most relevant parts from official regulatory documents.\n\n" +
@@ -70,8 +62,6 @@ public List<Document> compress(Query query, List<Document> documents) {
         "Key points:",
         query, content
     );
-
-
     return chatClient.prompt(prompt).call().content();
 }
 

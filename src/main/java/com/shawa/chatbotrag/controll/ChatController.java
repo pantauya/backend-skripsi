@@ -3,7 +3,6 @@ package com.shawa.chatbotrag.controll;
 import lombok.extern.slf4j.Slf4j;
 import java.nio.file.Paths;
 import java.time.LocalDateTime;
-import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
@@ -91,17 +90,14 @@ public class ChatController {
     "- Only mention documents that are actually cited in the answer. Do not list all documents.'\n" +
     "- Do not include opinions, suggestions, or extra interpretations outside the documents.\n\n" +
     "Response Format:\n" +
-    "1. Think Step-by-Step (in Bahasa Indonesia)\n" +
-    "2. Final Answer (concise & clear, still in Bahasa Indonesia)\n" +
-    "3. Sources:\n" +
-    "   Judul Dokumen (Status: Status dari metadata)\n\n" +
+    "Think Step-by-Step (in Bahasa Indonesia)\n" +
+    "Final Answer (concise & clear, still in Bahasa Indonesia)\n" +
+    "Sources:\n" +
+    "Judul Dokumen (Status: Status dari metadata)\n\n" +
     "=== Context ===\n{context}\n\n" +
     "=== Question ===\n{query}\n\n" +
     "Jawaban:"
 );
-
-
-
         PromptTemplate emptyContextPrompt = new PromptTemplate(
             "Maaf, tidak ada informasi yang tersedia untuk menjawab pertanyaan Anda."
         );
@@ -115,7 +111,7 @@ public class ChatController {
         this.threadRepository = threadRepository;
         this.metadataEnrichmentService = metadataEnrichmentService;
  
-        System.out.println("Using embedding model: " + embeddingModel.getClass().getName());
+   //     System.out.println("Using embedding model: " + embeddingModel.getClass().getName());
        this.chatClient = ChatClient.builder(chatModel)
        .build();
 
@@ -126,7 +122,7 @@ public class ChatController {
 
             log.info("User asked: {}", llmRequest.getQuery());
             Query userQuery = new Query(llmRequest.getQuery());
-            UUID threadId = llmRequest.getThreadId(); // Sesuaikan dengan bentuk threadId kamu
+            UUID threadId = llmRequest.getThreadId(); // Sesuaikan dengan bentuk threadId
             Thread thread = threadRepository.findById(threadId)
                 .orElseThrow(() -> new RuntimeException("Thread not found"));
 
@@ -156,13 +152,12 @@ public class ChatController {
                 documentsForQuery.put(expandedQuery, Collections.singletonList(documents));
             }
 
-                List<Document> retrievedDocuments = documentJoiner.join(documentsForQuery);
+            List<Document> retrievedDocuments = documentJoiner.join(documentsForQuery);
 
             log.info("Total unique retrieved documents/after joining docs: {}", retrievedDocuments.size());
             for (int i = 0; i < retrievedDocuments.size(); i++) {
                 log.info("Document {}: ID = {}, Content = {}", i, retrievedDocuments.get(i).getId(), retrievedDocuments.get(i).getContent());
             }
-            // Setelah ranking…
              metadataEnrichmentService.enrichStatus(retrievedDocuments);
             List<Document> rankedDocuments = documentRanker.rank(userQuery, retrievedDocuments);
 
@@ -175,15 +170,7 @@ public class ChatController {
                 );
             }
             int maxDocsToCompress = 4;
-                //double minScore = 0.75;
                 List<Document> docsToCompress = rankedDocuments.stream()
-                    // .filter(doc -> {
-                    //     Object scoreObj = doc.getMetadata().get("score");
-                    //     if (scoreObj instanceof Number) {
-                    //         return ((Number) scoreObj).doubleValue() >= minScore;
-                    //     }
-                    //     return false; // jika tidak ada skor, skip
-                    // })
                     .limit(maxDocsToCompress)
                     .collect(Collectors.toList());
 
@@ -218,7 +205,7 @@ public class ChatController {
             assistantMessage.setCreatedAt(LocalDateTime.now());
             messageRepository.save(assistantMessage);
 
-            // Update waktu terakhir thread
+
             thread.setUpdatedAt(LocalDateTime.now());
             threadRepository.save(thread);
            
