@@ -78,7 +78,7 @@ public class SimpleDocumentRanker implements DocumentRanker {
                 doc.getMetadata().put("score", maxSimilarity);
 
                 // Ambil status dan konversi ke prioritas
-                String status = ((String) doc.getMetadata().getOrDefault("status_peraturan", "Berlaku")).toLowerCase();
+                String status = ((String) doc.getMetadata().getOrDefault("status_peraturan", "Berlaku"));
                 int statusPriority = STATUS_PRIORITY.getOrDefault(status, Integer.MAX_VALUE); // makin tinggi makin tidak diprioritaskan
 
 
